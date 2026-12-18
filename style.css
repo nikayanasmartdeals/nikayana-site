@@ -40,8 +40,8 @@ footer a{color:#888}
 
 .dimg.prod{object-fit:contain;background:#fff;padding:14px}
 
-.socialbar{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 12px;background:#fff;border-bottom:1px solid #f0e6dc;font-size:14px;color:#555}
-.socialbar a.soc{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#f7f2ec;transition:transform .15s}
-.socialbar a.soc:hover{transform:scale(1.12)}
+.socialbar{display:flex;align-items:center;justify-content:center;gap:14px;padding:12px;background:#0d2a66;font-size:14px;color:#fff;font-weight:600}
+.socialbar a.soc{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#2453b3;transition:transform .15s,background .15s}
+.socialbar a.soc:hover{transform:scale(1.1);background:#2f66d6}
 .pills a img{vertical-align:-4px;margin-right:6px}
-@media(max-width:600px){.socialbar span{display:none}}
+@media(max-width:600px){.socialbar span{display:none}.socialbar a.soc{width:42px;height:42px}}
