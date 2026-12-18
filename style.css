@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#2b2b2b;background:#fffaf5;line-height:1.55}
+header{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.06);position:sticky;top:0;z-index:5}
+header a.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#2b2b2b;font-weight:700}
+header img{width:44px;height:44px;border-radius:50%}
+nav{white-space:nowrap}
+nav a{margin-left:20px;color:#555;text-decoration:none;font-size:15px}
+nav a:hover,nav a.active{color:#e0705f}
+main{max-width:980px;margin:0 auto;padding:24px 20px 48px}
+h1{font-size:32px;margin:8px 0 6px}
+h2{font-size:21px;margin:8px 0 6px;color:#c75f50}
+.lead{font-size:18px;margin:0 0 4px}
+.muted{color:#777;font-size:14px}
+.deals{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin:18px 0}
+.deal{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.dimg{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#fdeee6}
+.dimg.ph{aspect-ratio:auto;height:150px;display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:800;color:#e0705f}
+.dbody{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.dtop{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.store{background:#eef6f1;color:#1e4d33;padding:3px 10px;border-radius:999px;font-weight:600}
+.off{background:#e0705f;color:#fff;padding:3px 10px;border-radius:999px;font-weight:700}
+.deal h3{font-size:16px;margin:10px 0 6px;line-height:1.35}
+.price{margin:0 0 12px;font-size:15px}.price b{font-size:24px;color:#1e4d33}.price s{color:#999;margin-left:6px}
+.btn{margin-top:auto;display:block;text-align:center;background:#1e4d33;color:#fff;text-decoration:none;font-weight:700;padding:12px;border-radius:12px}
+.btn:hover{background:#2a6a47}.btn small{font-weight:400;opacity:.8}
+.checked{font-size:12px;color:#888;margin:8px 0 0}
+.disc{font-size:13px;color:#777}
+.card{background:#fff;border-radius:14px;padding:18px 22px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.pills a{display:inline-block;margin:6px 8px 0 0;padding:8px 14px;border-radius:999px;background:#a8d5b8;color:#1e4d33;text-decoration:none;font-weight:600;font-size:14px}
+footer{text-align:center;padding:22px;color:#888;font-size:13px;border-top:1px solid #f0e4da}
+footer a{color:#888}
+@media(max-width:600px){header{padding:10px 12px}header a.brand{font-size:14px;gap:8px}header img{width:36px;height:36px}nav a{margin-left:12px;font-size:14px}h1{font-size:26px}.lead{font-size:16px}main{padding:16px 14px 40px}}
+
+.guide h3{margin-top:1.4em}
+.guide ul,.guide ol{padding-left:1.3em;line-height:1.6}
+.tbl{overflow-x:auto}
+.tbl table{border-collapse:collapse;width:100%;font-size:.95em}
+.tbl th,.tbl td{border:1px solid #e4e4e4;padding:8px;text-align:left;vertical-align:top}
+.tbl th{background:#f6f6f6}
+
+.dimg.prod{object-fit:contain;background:#fff;padding:14px}
