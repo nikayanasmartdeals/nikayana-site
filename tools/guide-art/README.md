@@ -24,3 +24,24 @@ Free method only: Nika (`assets/nika-real.png`) is placed into scenes drawn in c
 6. After Julius approves the preview, move the entry from `pending` to `guides`
    and push. Agent 28 (n8n, hourly at :10) then adds the card, header,
    Pinterest button and share image to the live pages.
+
+## Tip posts (Facebook, Instagram, Threads, Pinterest)
+
+Every tip post gets two images with Nika, made the same free way:
+
+| Size | Used for |
+|---|---|
+| 1080x1350 (`post`) | Facebook / Instagram / Threads card (Posts tab column AF "cardImage") |
+| 1000x1500 (`pin`) | Pinterest pin |
+
+1. Pick a free-licence wall photo with the Unsplash connector (free photos only, never Unsplash+):
+   search a calm room/desk photo that fits the tip, call `download_asset` on it
+   (this records the download, as Unsplash asks) and download that URL
+   with `&w=1600` added. Note the photographer's name for `photo_credit`.
+2. Write a spec with `"scene": "tip"` (see `tips-example.json`): phone title + 3 short
+   lines, a sign word + icon, 3 chips, `kicker` "NIKA'S TIP", `footer`
+   "Nikayana Smart Deals  ·  Tips by Nika", `photo`, `photo_credit`.
+   Icons: names from ./icons (Lucide, ISC licence). For more icons run
+   `npm pack lucide-static`, unpack it, and point `NIKA_ICONS` at `package/icons`.
+3. Render: `python3 nika_scenes.py --nika ../../assets/nika-real.png --spec tips.json --out /tmp/tips --sizes post,pin`
+4. Look at both images; fix any text that overlaps or is cut off (shorten it).

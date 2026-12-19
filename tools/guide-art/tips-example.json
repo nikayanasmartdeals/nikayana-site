@@ -1,0 +1,28 @@
+{
+  "tip-sample-scam-deal": {
+    "scene": "tip",
+    "kicker": "NIKA'S TIP",
+    "title": "3 signs an online deal is a scam",
+    "pin_title": "3 Signs a Deal Is a Scam",
+    "pin_sub": "Check these before you pay",
+    "phone_title": "Scam check",
+    "phone_lines": [
+      "Price too good?",
+      "Odd web address",
+      "Gift card payment"
+    ],
+    "phone_icon": "shield-alert",
+    "sign_word": "STOP & CHECK",
+    "sign_icon": "triangle-alert",
+    "sign_color": "red",
+    "chips": [
+      "Check the URL",
+      "Pay by card",
+      "Read reviews"
+    ],
+    "photo": "/tmp/tips/bg.jpg",
+    "photo_credit": "Photo: Matúš Gocman / Unsplash",
+    "footer": "Nikayana Smart Deals  ·  Tips by Nika",
+    "seasonal": true
+  }
+}
