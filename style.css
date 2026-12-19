@@ -49,6 +49,15 @@ footer a{color:#888}
 
 .dimg.prod{object-fit:contain;background:#fff;padding:14px}
 
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin:18px 0}
+.gcards .card{margin:0;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.gcards .card .gbody{padding:14px 18px 18px}
+.gimg{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#fdeee6}
+.ghero{display:block;width:100%;height:auto;aspect-ratio:8/3;object-fit:cover;border-radius:16px;margin:10px 0 14px;background:#fdeee6}
+.pinit{display:inline-flex;align-items:center;gap:8px;margin:4px 0 14px;padding:8px 14px;border-radius:999px;background:#e60023;color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+.pinit img{width:18px;height:18px}
+.pinimg{display:none}
+
 .socialbar{display:flex;align-items:center;justify-content:center;gap:14px;padding:12px;background:#0d2a66;font-size:14px;color:#fff;font-weight:600}
 .socialbar a.soc{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#2453b3;transition:transform .15s,background .15s}
 .socialbar a.soc:hover{transform:scale(1.1);background:#2f66d6}
