@@ -45,3 +45,10 @@ Every tip post gets two images with Nika, made the same free way:
    `npm pack lucide-static`, unpack it, and point `NIKA_ICONS` at `package/icons`.
 3. Render: `python3 nika_scenes.py --nika ../../assets/nika-real.png --spec tips.json --out /tmp/tips --sizes post,pin`
 4. Look at both images; fix any text that overlaps or is cut off (shorten it).
+
+## Approved style
+
+Julius approved the sample tip image (`tips-example.json`, "3 Signs a Deal Is a Scam") on 2026-12-19
+as the look for tip posts: Nika with a phone and a sign, a soft free photo wall, free icons,
+3 chips, green footer. Keep this look. Its wording was a sample only and was not posted: a real
+tip on this topic must be fact-checked against official sources (FTC) first.
