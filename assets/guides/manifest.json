@@ -1,0 +1,12 @@
+{
+  "note": "Guides listed under guides get Nika images on the live site (Agent 28 reads this file every hour). pending = images made but not yet approved by Julius; they are NOT shown on the site.",
+  "guides": {
+    "guide-refurbished": {
+      "alt": "Nika checking a refurbished laptop with a before-you-buy checklist"
+    },
+    "guide-second-monitors": {
+      "alt": "Nika at a dual-monitor home-office desk"
+    }
+  },
+  "pending": {}
+}

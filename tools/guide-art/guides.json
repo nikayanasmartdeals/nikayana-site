@@ -1,0 +1,22 @@
+{
+  "guide-refurbished": {
+    "scene": "refurb",
+    "title": "Is Refurbished Worth It? How to Buy Refurbished Tech Safely",
+    "pin_title": "Is Refurbished Tech Worth It?",
+    "pin_sub": "Nika's 10-point checklist before you buy",
+    "badge": "REFURBISHED · GRADE A",
+    "screen": ["Battery health 92%", "Screen: no dead pixels", "Ports & keys tested", "1-year warranty"],
+    "clip_title": "Before you buy",
+    "checklist": ["Seller grade", "Warranty", "Return window", "Battery health", "Photos of unit"],
+    "chips": ["Warranty", "Return policy", "Grade A"],
+    "seasonal": true
+  },
+  "guide-second-monitors": {
+    "scene": "monitors",
+    "title": "Best Budget Second Monitors for Working From Home",
+    "pin_title": "Budget Second Monitors for WFH",
+    "pin_sub": "3 price-checked picks + dual-screen setup tips",
+    "chips": ["From $63.99", "Easy setup", "Price-checked"],
+    "seasonal": true
+  }
+}
