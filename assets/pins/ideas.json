@@ -1,5 +1,5 @@
 {
-  "note": "Agent 28 reads this file on every run. boards = Pinterest boards with their own feed (feed-<id>.xml). pins = extra Pinterest pins: each goes out once, on or after its date, in the feed of its board (a board id below, or guides, tips). guides = extra guide pages stored in this repo, listed on guides.html. Never change a slug after its pin is live.",
+  "note": "Agent 28 reads this file on every run. boards = Pinterest boards with their own feed (feed-<id>.xml). pins = extra Pinterest pins: each goes out once, on or after its date, in the feed of its board (a board id below, or guides, tips, deals, drops). guides = extra guide pages stored in this repo, listed on guides.html. Never change a slug after its pin is live.",
   "pins": [
     {
       "slug": "home-coffee-bar",
@@ -144,6 +144,78 @@
       "desc": "The sale price is not the final price. Check shipping, tax and fees before you pay online.",
       "link": "tip-check-total-price.html?pin=online-shopping-tips-photo",
       "img": "assets/pins/online-shopping-tips-photo.jpg"
+    },
+    {
+      "slug": "cozy-home-deals",
+      "board": "deals",
+      "date": "2026-12-24T01:00:00Z",
+      "title": "5 Cozy Home Deals for the Kitchen and Cold Days",
+      "desc": "Winter home deals checked on December 24: a stand mixer, a coffee and espresso maker, a mini fridge, a tower heater and a personal blender. Prices can change fast. eBayPartner",
+      "link": "index.html?pin=cozy-home-deals",
+      "img": "assets/pins/cozy-home-deals.jpg"
+    },
+    {
+      "slug": "home-finds-under-220",
+      "board": "deals",
+      "date": "2026-12-24T13:00:00Z",
+      "title": "5 Smart Home Finds Under $220",
+      "desc": "Home deals under $220, price-checked on December 24: robot vacuum, floor cleaner, cordless vacuum, video doorbell and portable speaker. Prices can change fast. eBayPartner",
+      "link": "index.html?pin=home-finds-under-220",
+      "img": "assets/pins/home-finds-under-220.jpg"
+    },
+    {
+      "slug": "new-or-refurbished-vacuum",
+      "board": "guides",
+      "date": "2026-12-25T01:00:00Z",
+      "title": "New or Refurbished? See the Price Difference",
+      "desc": "Is refurbished worth it? Compare one cordless vacuum at list price and certified refurbished, then read the easy buying guide before you shop. eBayPartner",
+      "link": "guide-refurbished.html?pin=new-or-refurbished-vacuum",
+      "img": "assets/pins/new-or-refurbished-vacuum.jpg"
+    },
+    {
+      "slug": "easy-ways-to-get-organized",
+      "board": "storage",
+      "date": "2026-12-25T13:00:00Z",
+      "title": "4 Easy Ways to Get Organized in a Small Space",
+      "desc": "Small space storage ideas for the new year: baskets, open shelves, a slim cabinet and one shelf at a time. Save this for your January reset. eBayPartner",
+      "link": "guide-small-space-storage.html?pin=easy-ways-to-get-organized",
+      "img": "assets/pins/easy-ways-to-get-organized.jpg"
+    },
+    {
+      "slug": "bright-home-office-look",
+      "board": "office",
+      "date": "2026-12-26T01:00:00Z",
+      "title": "Shop the Look: Bright Home Office for a Small Corner",
+      "desc": "Copy this bright home office: corner desk, soft lamp, monitor riser, desk chair and desk mat. Tap for setup tips and similar deals. eBayPartner",
+      "link": "guide-small-home-office.html?pin=bright-home-office-look",
+      "img": "assets/pins/bright-home-office-look.jpg"
+    },
+    {
+      "slug": "daily-deal-drop-every-night",
+      "board": "drops",
+      "date": "2026-12-26T13:00:00Z",
+      "title": "Daily Deal Drop: New US Deals Every Night",
+      "desc": "Up to 20 deals from US stores, picked and checked every night. Tap to open the latest list. Prices can change fast.",
+      "link": "drop.html?pin=daily-deal-drop-every-night",
+      "img": "assets/pins/daily-deal-drop-every-night.jpg"
+    },
+    {
+      "slug": "check-before-you-buy-online",
+      "board": "tips",
+      "date": "2026-12-27T01:00:00Z",
+      "title": "5 Things to Check Before You Buy Online",
+      "desc": "Online shopping checklist: compare prices, look at the seller, add shipping, read the return rules and pay with a card. Save this for your next order.",
+      "link": "tip-check-total-price.html?pin=check-before-you-buy-online",
+      "img": "assets/pins/check-before-you-buy-online.jpg"
+    },
+    {
+      "slug": "make-your-own-coffee-corner",
+      "board": "coffee",
+      "date": "2026-12-27T13:00:00Z",
+      "title": "Make Your Own Coffee Corner at Home",
+      "desc": "A simple home coffee bar for a small space: what to set up first, where to put it and how to keep it tidy. Tap for the easy guide. eBayPartner",
+      "link": "guide-home-coffee-bar.html?pin=make-your-own-coffee-corner",
+      "img": "assets/pins/make-your-own-coffee-corner.jpg"
     }
   ],
   "guides": [
