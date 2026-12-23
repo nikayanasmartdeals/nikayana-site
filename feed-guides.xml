@@ -41,5 +41,14 @@
     <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/refurbished-checklist.jpg" type="image/jpeg" length="0"/>
     <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/refurbished-checklist.jpg" medium="image"/>
   </item>
+  <item>
+    <title>Smart Buying Guides: What to Check Before You Buy</title>
+    <link>https://nikayanasmartdeals.netlify.app/guides.html?pin=buying-guides-photo</link>
+    <guid isPermaLink="false">idea|buying-guides-photo</guid>
+    <pubDate>Wed, 23 Dec 2026 05:57:00 GMT</pubDate>
+    <description>Easy buying guides for budget monitors, refurbished tech and home setups. Read before you buy. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/buying-guides-photo.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/buying-guides-photo.jpg" medium="image"/>
+  </item>
 </channel>
 </rss>

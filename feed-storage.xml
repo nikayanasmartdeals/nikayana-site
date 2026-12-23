@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>Nikayana Smart Deals – Small Space Storage Ideas</title>
+  <link>https://nikayanasmartdeals.netlify.app/</link>
+  <description>Nikayana Smart Deals – Small Space Storage Ideas</description>
+  <language>en-us</language>
+  <item>
+    <title>January Declutter Checklist: One Small Area at a Time</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-small-space-storage.html?pin=january-declutter-checklist#declutter</link>
+    <guid isPermaLink="false">idea|january-declutter-checklist</guid>
+    <pubDate>Wed, 23 Dec 2026 05:57:00 GMT</pubDate>
+    <description>Start the new year with a simple declutter checklist: kitchen drawer, pantry, closet, bathroom, entryway and cables. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/january-declutter-checklist.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/january-declutter-checklist.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Open Shelf Ideas for Small Kitchens</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-small-space-storage.html?pin=open-shelf-ideas#shelves</link>
+    <guid isPermaLink="false">idea|open-shelf-ideas</guid>
+    <pubDate>Wed, 23 Dec 2026 05:57:00 GMT</pubDate>
+    <description>How to keep open kitchen shelves pretty and simple to clean in a small kitchen. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/open-shelf-ideas.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/open-shelf-ideas.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Small Space Storage Ideas: Baskets, Shelves and Hidden Corners</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-small-space-storage.html</link>
+    <guid isPermaLink="false">idea|small-space-storage</guid>
+    <pubDate>Wed, 23 Dec 2026 05:57:00 GMT</pubDate>
+    <description>Small space storage ideas for apartments and small homes: baskets, shelves, under-bed boxes and door racks. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/guides/guide-small-space-storage-pin.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/guides/guide-small-space-storage-pin.jpg" medium="image"/>
+  </item>
+</channel>
+</rss>

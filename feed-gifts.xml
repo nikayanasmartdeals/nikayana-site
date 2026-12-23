@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>Nikayana Smart Deals – Gift Ideas Under $25</title>
+  <link>https://nikayanasmartdeals.netlify.app/</link>
+  <description>Nikayana Smart Deals – Gift Ideas Under $25</description>
+  <language>en-us</language>
+  <item>
+    <title>Desk Gifts for Coworkers Under $25</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-gifts-under-25.html?pin=desk-gifts-coworkers#desk</link>
+    <guid isPermaLink="false">idea|desk-gifts-coworkers</guid>
+    <pubDate>Wed, 23 Dec 2026 05:57:00 GMT</pubDate>
+    <description>Useful desk gift ideas for coworkers under $25: notebooks, organizers and mug warmers. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/desk-gifts-coworkers.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/desk-gifts-coworkers.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Gifts for Coffee Lovers Under $25</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-gifts-under-25.html?pin=coffee-lover-gifts#coffee</link>
+    <guid isPermaLink="false">idea|coffee-lover-gifts</guid>
+    <pubDate>Wed, 23 Dec 2026 05:57:00 GMT</pubDate>
+    <description>Budget gifts for coffee lovers: ceramic mugs, hand grinders and airtight canisters under $25. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/coffee-lover-gifts.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/coffee-lover-gifts.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Valentine's Day Gifts Under $25</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-gifts-under-25.html?pin=valentine-gifts-under-25#valentines</link>
+    <guid isPermaLink="false">idea|valentine-gifts-under-25</guid>
+    <pubDate>Wed, 23 Dec 2026 05:57:00 GMT</pubDate>
+    <description>Simple Valentine's Day gift ideas under $25 that are easy to wrap. Save this for February 14. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/valentine-gifts-under-25.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/valentine-gifts-under-25.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Gift Ideas Under $25 for Birthdays, Thank-Yous and Holidays</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-gifts-under-25.html</link>
+    <guid isPermaLink="false">idea|gifts-under-25</guid>
+    <pubDate>Wed, 23 Dec 2026 05:57:00 GMT</pubDate>
+    <description>Budget gift ideas under $25 for coffee lovers, coworkers and Valentine's Day, plus what to check before you buy. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/guides/guide-gifts-under-25-pin.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/guides/guide-gifts-under-25-pin.jpg" medium="image"/>
+  </item>
+</channel>
+</rss>
