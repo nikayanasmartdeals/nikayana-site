@@ -1,0 +1,74 @@
+{
+  "tip-unused-gift-cards": {
+    "scene": "tip",
+    "kicker": "NIKA'S TIP",
+    "footer": "Nikayana Smart Deals  ·  Tips by Nika",
+    "seasonal": true,
+    "title": "Got a gift card? Know this",
+    "pin_title": "Got a Gift Card? Know This",
+    "pin_sub": "Use it before fees can start",
+    "phone_title": "My gift card",
+    "phone_lines": [
+      "Check balance",
+      "Read the terms",
+      "Use it early"
+    ],
+    "phone_icon": "gift",
+    "sign_word": "USE IT",
+    "sign_icon": "clock",
+    "sign_color": "green",
+    "chips": [
+      "5-year minimum",
+      "Watch for fees",
+      "Keep the card"
+    ]
+  },
+  "tip-fake-delivery-texts": {
+    "scene": "tip",
+    "kicker": "NIKA'S TIP",
+    "footer": "Nikayana Smart Deals  ·  Tips by Nika",
+    "seasonal": true,
+    "title": "Fake delivery text? Don't tap",
+    "pin_title": "Fake Delivery Text? Don't Tap",
+    "pin_sub": "Check your order in the store account",
+    "phone_title": "New text",
+    "phone_lines": [
+      "Missed package?",
+      "Unpaid postage?",
+      "Strange link"
+    ],
+    "phone_icon": "truck",
+    "sign_word": "DON'T TAP",
+    "sign_icon": "triangle-alert",
+    "sign_color": "red",
+    "chips": [
+      "Don't click",
+      "Check your account",
+      "Report: 7726"
+    ]
+  },
+  "tip-check-total-price": {
+    "scene": "tip",
+    "kicker": "NIKA'S TIP",
+    "footer": "Nikayana Smart Deals  ·  Tips by Nika",
+    "seasonal": true,
+    "title": "Sale? Check the total first",
+    "pin_title": "Sale? Check the Total First",
+    "pin_sub": "3 checks before a clearance buy",
+    "phone_title": "Sale check",
+    "phone_lines": [
+      "Total with fees?",
+      "Returnable?",
+      "Condition?"
+    ],
+    "phone_icon": "tag",
+    "sign_word": "COMPARE",
+    "sign_icon": "search",
+    "sign_color": "coral",
+    "chips": [
+      "Add shipping",
+      "Read the terms",
+      "Check returns"
+    ]
+  }
+}
