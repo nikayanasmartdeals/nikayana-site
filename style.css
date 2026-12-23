@@ -63,3 +63,6 @@ footer a{color:#888}
 .socialbar a.soc:hover{transform:scale(1.1);background:#2f66d6}
 .pills a img{vertical-align:-4px;margin-right:6px}
 @media(max-width:600px){.socialbar span{display:none}.socialbar a.soc{width:42px;height:42px}}
+
+.golinks{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.golinks .btn{display:inline-block;width:auto;margin:0}
