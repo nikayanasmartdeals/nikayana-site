@@ -5,5 +5,23 @@
   <link>https://nikayanasmartdeals.netlify.app/</link>
   <description>Nikayana Smart Deals – Buying Guides</description>
   <language>en-us</language>
+  <item>
+    <title>Is Refurbished Worth It? How to Buy Refurbished Tech Safely</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-refurbished.html</link>
+    <guid isPermaLink="false">guide|refurbished</guid>
+    <pubDate>Sat, 19 Dec 2026 14:00:28 GMT</pubDate>
+    <description>A plain-English buying guide from Nika.</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/guides/guide-refurbished-pin.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/guides/guide-refurbished-pin.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Best Budget Second Monitors for Working From Home</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-second-monitors.html</link>
+    <guid isPermaLink="false">guide|second-monitors</guid>
+    <pubDate>Sun, 20 Dec 2026 11:00:27 GMT</pubDate>
+    <description>A plain-English buying guide from Nika.</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/guides/guide-second-monitors-pin.jpg" type="image/jpeg" length="0"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/guides/guide-second-monitors-pin.jpg" medium="image"/>
+  </item>
 </channel>
 </rss>
