@@ -1,5 +1,5 @@
 {
-  "note": "Agent 28 reads this file on every run. pins = extra Pinterest pins: each goes out once, on or after its date, in the feed of its board (guides or coffee). guides = extra guide pages stored in this repo, listed on guides.html. Never change a slug after its pin is live.",
+  "note": "Agent 28 reads this file on every run. boards = Pinterest boards with their own feed (feed-<id>.xml). pins = extra Pinterest pins: each goes out once, on or after its date, in the feed of its board (a board id below, or guides, tips). guides = extra guide pages stored in this repo, listed on guides.html. Never change a slug after its pin is live.",
   "pins": [
     {
       "slug": "home-coffee-bar",
@@ -27,6 +27,123 @@
       "desc": "A quick checklist for buying refurbished tech: store label, seller rating, warranty and return window. Save it before you shop.",
       "link": "guide-refurbished.html?pin=refurbished-checklist",
       "img": "assets/pins/refurbished-checklist.jpg"
+    },
+    {
+      "slug": "office-shelf-ideas",
+      "board": "office",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Shelf Ideas Above Your Desk for a Small Home Office",
+      "desc": "No space on your desk? Use the wall. Shelf ideas above a desk for small home offices, with tips for renters. eBayPartner",
+      "link": "guide-small-home-office.html?pin=office-shelf-ideas#shelves",
+      "img": "assets/pins/office-shelf-ideas.jpg"
+    },
+    {
+      "slug": "office-lighting-tips",
+      "board": "office",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Desk Lighting Tips for a Cozy Home Office",
+      "desc": "Less screen glare and softer evenings: where to put your desk, lamp and blinds in a small home office. eBayPartner",
+      "link": "guide-small-home-office.html?pin=office-lighting-tips#lighting",
+      "img": "assets/pins/office-lighting-tips.jpg"
+    },
+    {
+      "slug": "small-home-office",
+      "board": "office",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Home Office Ideas for Small Spaces: Desk Setups That Fit a Corner",
+      "desc": "Turn one corner into a home office: small desk setup, wall shelves, lighting and cable tips on a budget. eBayPartner",
+      "link": "guide-small-home-office.html",
+      "img": "assets/guides/guide-small-home-office-pin.jpg"
+    },
+    {
+      "slug": "desk-gifts-coworkers",
+      "board": "gifts",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Desk Gifts for Coworkers Under $25",
+      "desc": "Useful desk gift ideas for coworkers under $25: notebooks, organizers and mug warmers. eBayPartner",
+      "link": "guide-gifts-under-25.html?pin=desk-gifts-coworkers#desk",
+      "img": "assets/pins/desk-gifts-coworkers.jpg"
+    },
+    {
+      "slug": "coffee-lover-gifts",
+      "board": "gifts",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Gifts for Coffee Lovers Under $25",
+      "desc": "Budget gifts for coffee lovers: ceramic mugs, hand grinders and airtight canisters under $25. eBayPartner",
+      "link": "guide-gifts-under-25.html?pin=coffee-lover-gifts#coffee",
+      "img": "assets/pins/coffee-lover-gifts.jpg"
+    },
+    {
+      "slug": "valentine-gifts-under-25",
+      "board": "gifts",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Valentine's Day Gifts Under $25",
+      "desc": "Simple Valentine's Day gift ideas under $25 that are easy to wrap. Save this for February 14. eBayPartner",
+      "link": "guide-gifts-under-25.html?pin=valentine-gifts-under-25#valentines",
+      "img": "assets/pins/valentine-gifts-under-25.jpg"
+    },
+    {
+      "slug": "gifts-under-25",
+      "board": "gifts",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Gift Ideas Under $25 for Birthdays, Thank-Yous and Holidays",
+      "desc": "Budget gift ideas under $25 for coffee lovers, coworkers and Valentine's Day, plus what to check before you buy. eBayPartner",
+      "link": "guide-gifts-under-25.html",
+      "img": "assets/guides/guide-gifts-under-25-pin.jpg"
+    },
+    {
+      "slug": "january-declutter-checklist",
+      "board": "storage",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "January Declutter Checklist: One Small Area at a Time",
+      "desc": "Start the new year with a simple declutter checklist: kitchen drawer, pantry, closet, bathroom, entryway and cables. eBayPartner",
+      "link": "guide-small-space-storage.html?pin=january-declutter-checklist#declutter",
+      "img": "assets/pins/january-declutter-checklist.jpg"
+    },
+    {
+      "slug": "open-shelf-ideas",
+      "board": "storage",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Open Shelf Ideas for Small Kitchens",
+      "desc": "How to keep open kitchen shelves pretty and simple to clean in a small kitchen. eBayPartner",
+      "link": "guide-small-space-storage.html?pin=open-shelf-ideas#shelves",
+      "img": "assets/pins/open-shelf-ideas.jpg"
+    },
+    {
+      "slug": "small-space-storage",
+      "board": "storage",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Small Space Storage Ideas: Baskets, Shelves and Hidden Corners",
+      "desc": "Small space storage ideas for apartments and small homes: baskets, shelves, under-bed boxes and door racks. eBayPartner",
+      "link": "guide-small-space-storage.html",
+      "img": "assets/guides/guide-small-space-storage-pin.jpg"
+    },
+    {
+      "slug": "coffee-bar-photo",
+      "board": "coffee",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Home Coffee Bar Ideas for Small Kitchens",
+      "desc": "A small coffee station that is easy to copy: tray or cart, mug hooks, airtight jars and a cozy lamp. eBayPartner",
+      "link": "guide-home-coffee-bar.html?pin=coffee-bar-photo",
+      "img": "assets/pins/coffee-bar-photo.jpg"
+    },
+    {
+      "slug": "buying-guides-photo",
+      "board": "guides",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Smart Buying Guides: What to Check Before You Buy",
+      "desc": "Easy buying guides for budget monitors, refurbished tech and home setups. Read before you buy. eBayPartner",
+      "link": "guides.html?pin=buying-guides-photo",
+      "img": "assets/pins/buying-guides-photo.jpg"
+    },
+    {
+      "slug": "online-shopping-tips-photo",
+      "board": "tips",
+      "date": "2026-12-23T05:30:00Z",
+      "title": "Online Shopping Tips: Spot Hidden Costs Before You Pay",
+      "desc": "The sale price is not the final price. Check shipping, tax and fees before you pay online.",
+      "link": "tip-check-total-price.html?pin=online-shopping-tips-photo",
+      "img": "assets/pins/online-shopping-tips-photo.jpg"
     }
   ],
   "guides": [
@@ -36,6 +153,45 @@
       "blurb": "Tray, mug hooks, airtight jars and more: a cozy coffee corner without a big kitchen.",
       "updated": "December 23, 2026",
       "alt": "Nika at a small home coffee bar with a mug shelf, jars and a coffee maker"
+    },
+    {
+      "slug": "guide-small-home-office",
+      "title": "Small Home Office Ideas: Desk, Shelf and Lighting Tips",
+      "blurb": "A comfortable desk setup that fits a corner, with shelf, lighting and cable tips.",
+      "updated": "December 23, 2026",
+      "alt": "Small home office corner with a wood desk, a monitor and two wall shelves"
+    },
+    {
+      "slug": "guide-gifts-under-25",
+      "title": "Gift Ideas Under $25: Valentine's, Coffee Lovers and Coworkers",
+      "blurb": "Simple, useful gifts for Valentine's Day, coffee lovers and coworkers.",
+      "updated": "December 23, 2026",
+      "alt": "Gift box in brown paper tied with white string"
+    },
+    {
+      "slug": "guide-small-space-storage",
+      "title": "Small Space Storage Ideas and a January Declutter Checklist",
+      "blurb": "Baskets, open shelves and hidden corners, plus a simple January checklist.",
+      "updated": "December 23, 2026",
+      "alt": "White built-in shelves with woven baskets, cushions and plants"
+    }
+  ],
+  "boards": [
+    {
+      "id": "coffee",
+      "title": "Home Coffee Bar Ideas"
+    },
+    {
+      "id": "office",
+      "title": "Home Office Ideas for Small Spaces"
+    },
+    {
+      "id": "gifts",
+      "title": "Gift Ideas Under $25"
+    },
+    {
+      "id": "storage",
+      "title": "Small Space Storage Ideas"
     }
   ]
 }
