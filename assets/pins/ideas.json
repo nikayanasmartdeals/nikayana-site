@@ -1,0 +1,41 @@
+{
+  "note": "Agent 28 reads this file on every run. pins = extra Pinterest pins: each goes out once, on or after its date, in the feed of its board (guides or coffee). guides = extra guide pages stored in this repo, listed on guides.html. Never change a slug after its pin is live.",
+  "pins": [
+    {
+      "slug": "home-coffee-bar",
+      "board": "coffee",
+      "date": "2026-12-23T05:00:00Z",
+      "title": "Home Coffee Bar Ideas for Small Spaces: 5 Easy Setup Tips",
+      "desc": "Small kitchen? Set up a home coffee bar with a tray or cart, hanging mugs and labeled jars. Save these 5 coffee station ideas for your next kitchen refresh. eBayPartner",
+      "link": "guide-home-coffee-bar.html",
+      "img": "assets/guides/guide-home-coffee-bar-pin.jpg"
+    },
+    {
+      "slug": "dual-monitor-setup",
+      "board": "guides",
+      "date": "2026-12-23T05:00:00Z",
+      "title": "Dual Monitor Setup: 5 Tips for a Comfy Home Office Desk",
+      "desc": "Set up two monitors for working from home: screen height, distance, angle and display settings. Tap for budget second monitor picks. eBayPartner",
+      "link": "guide-second-monitors.html?pin=dual-monitor-setup",
+      "img": "assets/pins/dual-monitor-setup.jpg"
+    },
+    {
+      "slug": "refurbished-checklist",
+      "board": "guides",
+      "date": "2026-12-23T05:00:00Z",
+      "title": "Buying Refurbished? 5 Things to Check First",
+      "desc": "A quick checklist for buying refurbished tech: store label, seller rating, warranty and return window. Save it before you shop.",
+      "link": "guide-refurbished.html?pin=refurbished-checklist",
+      "img": "assets/pins/refurbished-checklist.jpg"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "guide-home-coffee-bar",
+      "title": "Home Coffee Bar Ideas for Small Spaces: 5 Easy Setup Tips",
+      "blurb": "Tray, mug hooks, airtight jars and more: a cozy coffee corner without a big kitchen.",
+      "updated": "December 23, 2026",
+      "alt": "Nika at a small home coffee bar with a mug shelf, jars and a coffee maker"
+    }
+  ]
+}
