@@ -50,5 +50,14 @@
     <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/cozy-home-deals.jpg" type="image/jpeg" length="211790"/>
     <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/cozy-home-deals.jpg" medium="image"/>
   </item>
+  <item>
+    <title>5 Smart Home Finds Under $220</title>
+    <link>https://nikayanasmartdeals.netlify.app/index.html?pin=home-finds-under-220</link>
+    <guid isPermaLink="false">idea|home-finds-under-220</guid>
+    <pubDate>Thu, 24 Dec 2026 05:00:00 GMT</pubDate>
+    <description>Home deals under $220, price-checked on December 24: robot vacuum, floor cleaner, cordless vacuum, video doorbell and portable speaker. Prices can change fast. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/home-finds-under-220.jpg" type="image/jpeg" length="149207"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/home-finds-under-220.jpg" medium="image"/>
+  </item>
 </channel>
 </rss>
