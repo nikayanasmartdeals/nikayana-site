@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>Nikayana Smart Deals – Safe Shopping Tips</title>
+  <link>https://nikayanasmartdeals.netlify.app/</link>
+  <description>Nikayana Smart Deals – Safe Shopping Tips</description>
+  <language>en-us</language>
+  <item>
+    <title>Check the Return Policy Before You Buy</title>
+    <link>https://nikayanasmartdeals.netlify.app/tip-check-return-policy.html</link>
+    <guid isPermaLink="false">tip|check-return-policy</guid>
+    <pubDate>Thu, 24 Dec 2026 14:00:58 GMT</pubDate>
+    <description>The FTC says to check how many days you have to return an item, whether there is a restocking fee, and who pays return shipping. Sale items may have different return policies. Compare the total cost with shipping, taxes and fees. #SmartShopping #ShoppingTips #ReturnPolicy</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/tip-return-policy-photo.jpg" type="image/jpeg" length="210771"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/tip-return-policy-photo.jpg" medium="image"/>
+  </item>
+</channel>
+</rss>
