@@ -23,5 +23,14 @@
     <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/coffee-bar-photo.jpg" type="image/jpeg" length="247749"/>
     <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/coffee-bar-photo.jpg" medium="image"/>
   </item>
+  <item>
+    <title>Make Your Own Coffee Corner at Home</title>
+    <link>https://nikayanasmartdeals.netlify.app/guide-home-coffee-bar.html?pin=make-your-own-coffee-corner</link>
+    <guid isPermaLink="false">idea|make-your-own-coffee-corner</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
+    <description>A simple home coffee bar for a small space: what to set up first, where to put it and how to keep it tidy. Tap for the easy guide. eBayPartner</description>
+    <enclosure url="https://nikayanasmartdeals.netlify.app/assets/pins/make-your-own-coffee-corner.jpg" type="image/jpeg" length="201758"/>
+    <media:content url="https://nikayanasmartdeals.netlify.app/assets/pins/make-your-own-coffee-corner.jpg" medium="image"/>
+  </item>
 </channel>
 </rss>
