@@ -6,6 +6,15 @@
   <description>Price-checked US tech and home-office deals.</description>
   <language>en-us</language>
   <item>
+    <title>Nika's Daily Deal Drop – Jan 1: 8 US deals up to 77% off</title>
+    <link>https://nikayanasmartdeals.netlify.app/drop.html?d=2027-01-01</link>
+    <guid isPermaLink="false">drop|2027-01-01</guid>
+    <pubDate>Fri, 01 Jan 2027 12:04:42 GMT</pubDate>
+    <description>8 hand-picked, price-checked US deals for Jan 1, up to 77% off. Tap to see today's deals at Nikayana Smart Deals.</description>
+    <enclosure url="https://nikayanasmartdeals.github.io/nikayana-site/assets/pins/drop-v3-2027-01-01.jpg" type="image/jpeg" length="217403"/>
+    <media:content url="https://nikayanasmartdeals.github.io/nikayana-site/assets/pins/drop-v3-2027-01-01.jpg" medium="image"/>
+  </item>
+  <item>
     <title>Nika's Daily Deal Drop – Dec 30: 14 US deals up to 81% off</title>
     <link>https://nikayanasmartdeals.netlify.app/drop.html?d=2026-12-30</link>
     <guid isPermaLink="false">drop|2026-12-30</guid>
@@ -13,15 +22,6 @@
     <description>14 hand-picked, price-checked US deals for Dec 30, up to 81% off. Tap to see today's deals at Nikayana Smart Deals.</description>
     <enclosure url="https://nikayanasmartdeals.github.io/nikayana-site/assets/pins/drop-v3-2026-12-30.jpg" type="image/jpeg" length="214510"/>
     <media:content url="https://nikayanasmartdeals.github.io/nikayana-site/assets/pins/drop-v3-2026-12-30.jpg" medium="image"/>
-  </item>
-  <item>
-    <title>Nika's Daily Deal Drop – Dec 29: 17 US deals up to 76% off</title>
-    <link>https://nikayanasmartdeals.netlify.app/drop.html?d=2026-12-29</link>
-    <guid isPermaLink="false">drop|2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 12:04:42 GMT</pubDate>
-    <description>17 hand-picked, price-checked US deals for Dec 29, up to 76% off. Tap to see today's deals at Nikayana Smart Deals.</description>
-    <enclosure url="https://nikayanasmartdeals.github.io/nikayana-site/assets/pins/drop-v3-2026-12-29.jpg" type="image/jpeg" length="214531"/>
-    <media:content url="https://nikayanasmartdeals.github.io/nikayana-site/assets/pins/drop-v3-2026-12-29.jpg" medium="image"/>
   </item>
   <item>
     <title>Daily Deal Drop: New US Deals Every Night</title>
